@@ -1,0 +1,49 @@
+/* Remove all default Vite styling that's causing issues */
+#root {
+  /* Remove the max-width, margin, padding, and text-align that's making things look weird */
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Remove all the logo animations and default styling */
+.logo {
+  height: 1.5em; /* Much smaller, normal size */
+  padding: 0;
+  will-change: auto;
+  transition: none;
+}
+
+.logo:hover {
+  filter: none; /* Remove the glowing effect */
+}
+
+.logo.react:hover {
+  filter: none; /* Remove the glowing effect */
+}
+
+/* Remove the spinning animation */
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Disable the spinning animation */
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: none; /* Remove spinning */
+  }
+}
+
+/* Make cards normal size */
+.card {
+  padding: 1rem; /* Much smaller padding */
+}
+
+/* Remove the weird text color */
+.read-the-docs {
+  color: inherit; /* Use normal text color */
+}
